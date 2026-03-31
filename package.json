@@ -1,0 +1,37 @@
+{
+  "name": "grounds-control",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
+    "start": "npm run daemon",
+    "daemon": "tsx daemon.ts",
+    "cron:start": "rm -f .cron-manager.pid && nohup tsx cron-manager.ts > cron.log 2>&1 & sleep 1 && [ -f .cron-manager.pid ] && echo 'Cron Manager Started' || echo 'Failed to start'",
+    "cron:stop": "[ -f .cron-manager.pid ] && kill $(cat .cron-manager.pid) && rm .cron-manager.pid || echo 'Cron Manager not running'",
+    "cron:status": "[ -f .cron-manager.pid ] && ps -p $(cat .cron-manager.pid) > /dev/null && echo 'Cron Manager Running' || echo 'Cron Manager Stopped'"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-auto": "^3.0.0",
+    "@sveltejs/kit": "^2.0.0",
+    "@sveltejs/vite-plugin-svelte": "^4.0.4",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.19.37",
+    "@types/node-cron": "^3.0.11",
+    "svelte": "^5.0.0",
+    "svelte-check": "^4.0.0",
+    "tslib": "^2.4.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.3"
+  },
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "js-yaml": "^4.1.1",
+    "node-cron": "^4.2.1"
+  }
+}

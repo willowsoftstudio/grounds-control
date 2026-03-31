@@ -1,0 +1,45 @@
+{
+  "splashTitle": "Weekend Review: March 28-29",
+  "gossipItems": [
+    {
+      "text": "\"No Kings\" Global Protests: 9 million rally against U.S. policies and Iran war.",
+      "mood": "danger"
+    },
+    {
+      "text": "Iran War Escalation: Israeli airstrikes on Tehran; Iran retaliates; Houthis join.",
+      "mood": "danger"
+    },
+    {
+      "text": "OpenAI Defense Deal: ChatGPT provided to DoD; users flee to Claude in massive numbers.",
+      "mood": "serious"
+    },
+    {
+      "text": "Karachi Consulate Attack: 22 dead in violent clashes during anti-war protests.",
+      "mood": "danger"
+    },
+    {
+      "text": "Cuba Energy Crisis: Massive blackout in western Cuba; Havana without power.",
+      "mood": "serious"
+    },
+    {
+      "text": "Ilia Malinin's Third World Title: American skater clinches 3rd consecutive world title.",
+      "mood": "celebration"
+    },
+    {
+      "text": "Instagram Encryption Ends: Meta forced to drop E2EE for DMs due to regulation.",
+      "mood": "serious"
+    },
+    {
+      "text": "NCAA Elite Eight: Final Four spots determined in high-stakes regional finals.",
+      "mood": "epic"
+    },
+    {
+      "text": "Dubai World Cup: Prestigious horse racing event held with elite international field.",
+      "mood": "grand"
+    },
+    {
+      "text": "China's Battery Expansion: EVE Energy announces $830M manufacturing investment.",
+      "mood": "electric"
+    }
+  ]
+}

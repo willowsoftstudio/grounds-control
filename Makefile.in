@@ -1,0 +1,34 @@
+# @configure_input@
+
+# Variables populated by autoconf
+NODE = @NODE@
+NPM = @NPM@
+
+# Default target
+all: build
+
+# Install dependencies
+install:
+	$(NPM) install
+
+# Start the dev server
+dev:
+	$(NPM) run dev
+
+# Run the daemon
+daemon:
+	$(NPM) run daemon
+
+# Build for production
+build:
+	$(NPM) run build
+
+# Run project checks (linting/type checking)
+check:
+	$(NPM) run check
+
+# Clean build artifacts and dependencies
+clean:
+	rm -rf node_modules .svelte-kit dist
+
+.PHONY: all install dev daemon build check clean

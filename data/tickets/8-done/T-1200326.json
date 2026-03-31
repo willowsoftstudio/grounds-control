@@ -1,0 +1,134 @@
+{
+  "id": "T-1200326",
+  "title": "Spillnado - Your weekend of March 28 and 29th in review",
+  "description": "Top 10 big events that happened this week around the world.",
+  "state": "8-done",
+  "status": "TODO",
+  "requires_approval": false,
+  "human_approved": true,
+  "skip_tools": true,
+  "skip_socials": true,
+  "skip_image": true,
+  "tags": [
+    "spillnado"
+  ],
+  "data": {
+    "report": {
+      "title": "Top 10 Global Events: March 28-29, 2026",
+      "summary": "The weekend was characterized by significant geopolitical tension in the Middle East, widespread 'No Kings' protests, and global cultural/environmental observances like Earth Hour and Palm Sunday.",
+      "events": [
+        {
+          "rank": 1,
+          "event": "U.S. Military Escalation in the Middle East",
+          "date": "March 28, 2026",
+          "details": "U.S. Marines arrived in the Middle East as the Pentagon prepared for potential ground operations in Iran, marking a significant escalation in the five-week-old regional conflict."
+        },
+        {
+          "rank": 2,
+          "event": "Global 'No Kings' Protests",
+          "date": "March 28, 2026",
+          "details": "Millions protested in the U.S. and major world cities (Paris, Berlin, Rome) against the Trump administration's ICE policies and executive overreach."
+        },
+        {
+          "rank": 3,
+          "event": "Houthi Missile Attacks on Israel",
+          "date": "March 28-29, 2026",
+          "details": "Yemen-based Houthi forces launched missile and drone strikes against Israel, widening the Iran-aligned conflict."
+        },
+        {
+          "rank": 4,
+          "event": "Earth Hour 2026",
+          "date": "March 28, 2026",
+          "details": "Iconic landmarks and homes worldwide dimmed lights for one hour on Saturday night to promote environmental awareness."
+        },
+        {
+          "rank": 5,
+          "event": "Middle East Peace Mediation in Pakistan",
+          "date": "March 28-29, 2026",
+          "details": "Foreign ministers from Egypt, Turkey, and Saudi Arabia met in Islamabad to mediate between the U.S. and Iran."
+        },
+        {
+          "rank": 6,
+          "event": "Ukraine-Qatar Defense Pact",
+          "date": "March 28-29, 2026",
+          "details": "Ukraine and Qatar signed a 10-year defense agreement focusing on joint development of missile and drone defense systems."
+        },
+        {
+          "rank": 7,
+          "event": "Global Energy Price Surge",
+          "date": "March 28-29, 2026",
+          "details": "Fears of a Strait of Hormuz blockade led to a 20% petrol price hike in Vietnam and strategic oil reserve taps in Asia."
+        },
+        {
+          "rank": 8,
+          "event": "Palm Sunday Observances",
+          "date": "March 29, 2026",
+          "details": "Millions of Christians observed Palm Sunday, starting Holy Week with major processions in Jerusalem, Rome, and Latin America."
+        },
+        {
+          "rank": 10,
+          "event": "Major Cultural and Sporting Events",
+          "date": "March 28-29, 2026",
+          "details": "The weekend featured Art Basel Hong Kong, Ultra Music Festival in Miami, and Japanese Grand Prix qualifiers."
+        },
+        {
+          "rank": 9,
+          "event": "Derby City Centre Incident (UK)",
+          "date": "March 28, 2026",
+          "details": "A car mowed down approximately 20 people in Derby, England; a suspect was arrested after numerous hospitalizations."
+        }
+      ],
+      "marketability": "High. The mix of intense geopolitical news and global cultural events provides rich content for news roundups and social media commentary.",
+      "tool_proposal": "No additional tool is needed as the current request focuses on informational synthesis for a review video. The existing Spillnado pipeline is sufficient."
+    },
+    "market_analysis": {
+      "marketability_score": 8,
+      "monetization_strategy": "Short-form video roundup (Spillnado) targeting high-engagement geopolitical and cultural niches. Ad-revenue and cross-promotion of relevant global news sources.",
+      "recommendation": "Proceed to production. The blend of high-stakes geopolitical tension, widespread protests, and global cultural moments creates a compelling weekend review. The data is already well-structured for the Spillnado template."
+    }
+  },
+  "assigned_to": null,
+  "history": [
+    {
+      "event": "Ticket created manually",
+      "timestamp": 1774900000000
+    },
+    {
+      "event": "Human manually moved ticket from backlog to todo",
+      "timestamp": 1774911789844,
+      "human_moved": true
+    },
+    {
+      "event": "Barista claimed ticket and moved to 2-researching",
+      "timestamp": 1774911800000
+    },
+    {
+      "event": "Gemini CLI claimed ticket and started research",
+      "timestamp": 1774911810000
+    },
+    {
+      "event": "Gemini CLI completed research and is reporting to the Barista.",
+      "timestamp": 1774911820000
+    },
+    {
+      "event": "Barista moved ticket to Lane 3-market-analysis and reset for new assignment",
+      "timestamp": 1774911830000
+    },
+    {
+      "event": "Pat claimed ticket and started market analysis",
+      "timestamp": 1774912000000
+    },
+    {
+      "event": "Pat completed evaluation and is reporting to the Barista.",
+      "timestamp": 1774912100000
+    },
+    {
+      "event": "Barista moved ticket to Lane 6-video-editing and reset for new assignment",
+      "timestamp": 1774912110000
+    },
+    {
+      "event": "Rumi: Starting video production phase. Analyzing tags for routing to youtube, tiktok, and remotion specialists.",
+      "timestamp": 1774912120000
+    }
+  ]
+}

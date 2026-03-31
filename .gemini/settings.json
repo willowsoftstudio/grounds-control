@@ -1,0 +1,29 @@
+{
+  "skills": {
+    "enabled": true
+  },
+  "experimental": {
+    "enableAgents": true
+  },
+  "hooks": {
+    "BeforeTool": [
+      {
+        "matcher": "write_file|replace|run_shell_command",
+        "hooks": [
+          {
+            "name": "hierarchy-enforcer",
+            "type": "command",
+            "command": "bash .gemini/hooks/hierarchy-enforcer.sh",
+            "timeout": 5000
+          },
+          {
+            "name": "spillnado-template-automator",
+            "type": "command",
+            "command": "bash .gemini/hooks/spillnado-template-automator.sh",
+            "timeout": 5000
+          }
+        ]
+      }
+    ]
+  }
+}

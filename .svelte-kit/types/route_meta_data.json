@@ -1,0 +1,14 @@
+{
+	"/": [
+		"src/routes/+page.server.ts"
+	],
+	"/api/crons": [
+		"src/routes/api/crons/+server.ts"
+	],
+	"/api/tickets": [
+		"src/routes/api/tickets/+server.ts"
+	],
+	"/employees/[id]": [
+		"src/routes/employees/[id]/+page.server.ts"
+	]
+}
